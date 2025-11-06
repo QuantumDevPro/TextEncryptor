@@ -4,11 +4,11 @@
 ---
 ## Table of Contents
 - [Overview](#overview)
-- [Project Structure](##ProjectStructure)
-- [Getting Started](##GettingStarted)
-- [Installation Steps](###InstallationSteps)
-- [How to Use](###HowtoUse)
-- [Troubleshooting](##Troubleshooting)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Installation Steps](#installation-steps)
+- [How to Use](#how-to-use)
+- [Troubleshooting](#troubleshooting)
 ---
 
 ## Overview
