@@ -1,6 +1,16 @@
 
 # Text File Encryption and Decryption Tool
 
+---
+## Table of Contents
+- [Overview](#overview)
+- [Project Structure](##ProjectStructure)
+- [Getting Started](##GettingStarted)
+- [Installation Steps](###InstallationSteps)
+- [How to Use](###HowtoUse)
+- [Troubleshooting](##Troubleshooting)
+---
+
 ## Overview
 TextEncryptor is a command-line encryption tool that allows users to encrypt and decrypt text using multiple encryption methods. The project supports:
 -  **Rail Fence Cipher**
